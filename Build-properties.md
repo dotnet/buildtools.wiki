@@ -1,6 +1,6 @@
 Here is the list of properties build command supports.
 
-To pass property simply use msbuild arguments to pass it:
+To pass property simply use msbuild arguments to pass it:  
 build /p:NameOfTheProperty=value;NameOfOtherProperty=value2
 
 Tests related properties:
