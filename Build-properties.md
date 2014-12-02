@@ -3,7 +3,11 @@ Here is the list of properties build command supports.
 To pass property simply use msbuild arguments to pass it:  
 `build /p:NameOfTheProperty=value;NameOfOtherProperty=value2`
 
+Signing related properties:
+* SkipSigning - [true] suppress OSS signing binaries during build
+
 Tests related properties:
+* SkipTests - [true] suppress running tests during build
 * IncludeTraits - [Xunit specific] run only tests marked with those traits
 * ExcludeTraits - [Xunit specific] run all tests except marked with those traits  
   Examples of applying trait filter:  
