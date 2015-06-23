@@ -13,4 +13,5 @@ Tests related properties:
   Examples of applying trait filter:  
   `build /p:IncludeTraits=TraitName=TraitValue`  
   `build /p:ExcludeTraits=TraitName=TraitValue`
+* TestWithLocalLibraries - [true] This replaces nugget references in test, with local built version of a library. This is useful because nugget references may not match the latest version checked in in the corefx repo.
 
