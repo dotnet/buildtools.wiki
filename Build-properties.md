@@ -1,4 +1,4 @@
-Here is the list of properties build command supports.
+Here is the list of properties the build command supports.
 
 To pass property simply use msbuild arguments to pass it:  
 `build /p:NameOfTheProperty=value;NameOfOtherProperty=value2`
@@ -13,5 +13,5 @@ Tests related properties:
   Examples of applying trait filter:  
   `build /p:IncludeTraits=TraitName=TraitValue`  
   `build /p:ExcludeTraits=TraitName=TraitValue`
-* TestWithLocalLibraries - [true] This replaces nugget references in test, with local built version of a library. This is useful because nugget references may not match the latest version checked in in the corefx repo.
+* TestWithLocalLibraries - [true] This replaces nuget references in test, with local built version of a library. This is useful because nuget references may not match the latest version checked in in the corefx repo.
 
