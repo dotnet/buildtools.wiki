@@ -1,4 +1,15 @@
-To validate your build tools changes in another local repo, like CoreFx repo, you can create a props file like:
+## Force another repo to pick-up locally built BuiltTools Packages
+To validate your build tools changes in another local repo, like CoreFx repo, override the BUILDTOOLS_SOURCE and then run init-tools.cmd force. This of course assumes the repo's init-tools.cmd supports the same extensibility as the one in corefx.
+
+Example:
+```
+set BUILDTOOLS_SOURCE=d:\git\buildtools\bin\packages
+init-tools.cmd force
+```
+
+### *This is the older mechanism*
+
+Alternatively you could use the configuration file similar to below to have the package build in BuildTools overright a package cache with every time it is built. You will still need to force it to be restored/installed via init-tools.cmd force in the other local repo. 
 ```
 <Project ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
