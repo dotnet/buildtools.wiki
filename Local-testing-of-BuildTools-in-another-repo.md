@@ -1,6 +1,8 @@
 ## Force another repo to pick-up locally built BuiltTools Packages
 To validate your build tools changes in another local repo, like CoreFx repo, override the BUILDTOOLS_SOURCE and then run init-tools.cmd force. This of course assumes the repo's init-tools.cmd supports the same extensibility as the one in corefx.
 
+Make sure to set BuildToolsVersion.txt in the consuming repo to match the version of buildtools that was built.
+
 Example:
 ```
 set BUILDTOOLS_SOURCE=d:\git\buildtools\bin\packages
