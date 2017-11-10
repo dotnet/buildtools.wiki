@@ -39,6 +39,6 @@ This covers the scenario where you would like to make changes to buildtools whic
   2. Repeat the process from above to have the updated dll in your Tools directory. Ensure you copy the pdbs from bin\AnyOS.AnyCPU.Debug\<Project> into the Tools dir.
   3. Invoke the step you would like to debug and select Visual Studio Debugger.
   
-  **Using CrossPlat MSBuild on *nix**
+  **Using CrossPlat MSBuild on \*nix**
   1. Add a call to Debugger.Launch()
   2. Attach to an instance of VSCode after setting up the appropriate launch.json
